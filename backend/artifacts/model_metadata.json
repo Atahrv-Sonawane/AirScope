@@ -1,0 +1,114 @@
+{
+  "model_name": "Ridge Regression",
+  "algorithm": "Ridge (L2 Regularized Linear Regression)",
+  "target_variable": "predicted_aqi",
+  "target_description": "Continuous Air Quality Index (AQI)",
+  "dataset_total_samples": 1460,
+  "train_samples": 1168,
+  "test_samples": 292,
+  "random_state": 42,
+  "feature_schema": [
+    {
+      "name": "location",
+      "label": "Monitoring Location",
+      "type": "categorical",
+      "options": [
+        "Ankara",
+        "Bursa",
+        "Istanbul",
+        "Izmir"
+      ],
+      "required": true,
+      "default": "Istanbul",
+      "description": "City/region of the air monitoring station"
+    },
+    {
+      "name": "pm2.5",
+      "label": "PM2.5 (Fine Particulate Matter)",
+      "type": "numeric",
+      "unit": "\u00b5g/m\u00b3",
+      "min": 0.0,
+      "max": 100.6,
+      "dataset_min": 2.94,
+      "dataset_max": 67.08,
+      "dataset_mean": 35.08,
+      "default": 35.08,
+      "required": true,
+      "description": "Inhalable particles with diameters 2.5 micrometers and smaller"
+    },
+    {
+      "name": "pm10",
+      "label": "PM10 (Inhalable Particles)",
+      "type": "numeric",
+      "unit": "\u00b5g/m\u00b3",
+      "min": 0.0,
+      "max": 213.3,
+      "dataset_min": 0.0,
+      "dataset_max": 142.22,
+      "dataset_mean": 69.77,
+      "default": 69.77,
+      "required": true,
+      "description": "Inhalable particles with diameters 10 micrometers and smaller"
+    },
+    {
+      "name": "temperature",
+      "label": "Ambient Temperature",
+      "type": "numeric",
+      "unit": "\u00b0C",
+      "min": -10.0,
+      "max": 50.0,
+      "dataset_min": 5.1,
+      "dataset_max": 35.0,
+      "dataset_mean": 19.98,
+      "default": 19.98,
+      "required": true,
+      "description": "Ambient atmospheric temperature at the monitoring site"
+    }
+  ],
+  "evaluation_metrics": {
+    "test_r2": 0.7084,
+    "test_mae": 4.0392,
+    "test_rmse": 5.1166,
+    "cv_mean_r2": 0.7385,
+    "cv_std_r2": 0.0205,
+    "cv_mean_mae": 3.934,
+    "cv_mean_rmse": 4.8681
+  },
+  "coefficients": [
+    {
+      "feature": "location_Ankara",
+      "coefficient": -0.2294
+    },
+    {
+      "feature": "location_Bursa",
+      "coefficient": 0.3949
+    },
+    {
+      "feature": "location_Istanbul",
+      "coefficient": 0.0698
+    },
+    {
+      "feature": "location_Izmir",
+      "coefficient": -0.2352
+    },
+    {
+      "feature": "pm2.5",
+      "coefficient": 5.113
+    },
+    {
+      "feature": "pm10",
+      "coefficient": 5.8813
+    },
+    {
+      "feature": "temperature",
+      "coefficient": -1.7515
+    }
+  ],
+  "intercept": 44.3612,
+  "limitations": [
+    "Dataset represents observations from 4 specific metropolitan areas in Turkey (Istanbul, Ankara, Izmir, Bursa) during the year 2023.",
+    "Predictions are derived primarily from PM2.5, PM10, temperature, and monitoring location; secondary pollutants like NO2, SO2, CO, and O3 are not in this dataset.",
+    "Predictions reflect physical sensor relationship with an average residual uncertainty of +/- 4.88 AQI units (RMSE).",
+    "Atmospheric inversions, unexpected industrial accidents, or extreme dust storm events may deviate from standard linear physics bounds."
+  ]
+}

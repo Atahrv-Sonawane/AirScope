@@ -1,0 +1,16 @@
+/* Minimal CSS Reset - Clean Canvas for AirScope Design System */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fbfbfa;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

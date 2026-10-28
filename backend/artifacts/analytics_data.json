@@ -1,0 +1,2991 @@
+{
+  "model_comparison": [
+    {
+      "model": "Linear Regression",
+      "train_r2": 0.7451,
+      "val_r2": 0.7385,
+      "val_r2_std": 0.0205,
+      "val_mae": 3.9342,
+      "val_mae_std": 0.1271,
+      "val_rmse": 4.8682,
+      "val_rmse_std": 0.0568
+    },
+    {
+      "model": "Ridge Regression",
+      "train_r2": 0.7451,
+      "val_r2": 0.7385,
+      "val_r2_std": 0.0205,
+      "val_mae": 3.934,
+      "val_mae_std": 0.1271,
+      "val_rmse": 4.8681,
+      "val_rmse_std": 0.0572
+    },
+    {
+      "model": "Random Forest Regressor",
+      "train_r2": 0.8838,
+      "val_r2": 0.705,
+      "val_r2_std": 0.0182,
+      "val_mae": 4.1538,
+      "val_mae_std": 0.1229,
+      "val_rmse": 5.1739,
+      "val_rmse_std": 0.1009
+    },
+    {
+      "model": "Extra Trees Regressor",
+      "train_r2": 0.8207,
+      "val_r2": 0.7147,
+      "val_r2_std": 0.019,
+      "val_mae": 4.0926,
+      "val_mae_std": 0.0872,
+      "val_rmse": 5.0875,
+      "val_rmse_std": 0.1129
+    },
+    {
+      "model": "Gradient Boosting Regressor",
+      "train_r2": 0.7954,
+      "val_r2": 0.7157,
+      "val_r2_std": 0.0099,
+      "val_mae": 4.0925,
+      "val_mae_std": 0.1523,
+      "val_rmse": 5.0843,
+      "val_rmse_std": 0.1625
+    },
+    {
+      "model": "HistGradientBoosting Regressor",
+      "train_r2": 0.7805,
+      "val_r2": 0.7088,
+      "val_r2_std": 0.0082,
+      "val_mae": 4.1269,
+      "val_mae_std": 0.1795,
+      "val_rmse": 5.1465,
+      "val_rmse_std": 0.1793
+    }
+  ],
+  "test_metrics": {
+    "r2": 0.7084,
+    "mae": 4.0392,
+    "rmse": 5.1166
+  },
+  "feature_importance": [
+    {
+      "feature": "location_Ankara",
+      "coefficient": -0.2294
+    },
+    {
+      "feature": "location_Bursa",
+      "coefficient": 0.3949
+    },
+    {
+      "feature": "location_Istanbul",
+      "coefficient": 0.0698
+    },
+    {
+      "feature": "location_Izmir",
+      "coefficient": -0.2352
+    },
+    {
+      "feature": "pm2.5",
+      "coefficient": 5.113
+    },
+    {
+      "feature": "pm10",
+      "coefficient": 5.8813
+    },
+    {
+      "feature": "temperature",
+      "coefficient": -1.7515
+    }
+  ],
+  "distributions": {
+    "pm2.5": {
+      "bins": [
+        2.94,
+        6.15,
+        9.35,
+        12.56,
+        15.77,
+        18.98,
+        22.18,
+        25.39,
+        28.6,
+        31.8,
+        35.01,
+        38.22,
+        41.42,
+        44.63,
+        47.84,
+        51.04,
+        54.25,
+        57.46,
+        60.67,
+        63.87
+      ],
+      "counts": [
+        5,
+        6,
+        9,
+        22,
+        50,
+        60,
+        87,
+        125,
+        172,
+        177,
+        185,
+        188,
+        124,
+        107,
+        62,
+        38,
+        20,
+        17,
+        3,
+        3
+      ],
+      "mean": 35.08,
+      "median": 35.23,
+      "std": 10.08,
+      "min": 2.94,
+      "max": 67.08
+    },
+    "pm10": {
+      "bins": [
+        0.0,
+        7.11,
+        14.22,
+        21.33,
+        28.44,
+        35.55,
+        42.67,
+        49.78,
+        56.89,
+        64.0,
+        71.11,
+        78.22,
+        85.33,
+        92.44,
+        99.55,
+        106.66,
+        113.78,
+        120.89,
+        128.0,
+        135.11
+      ],
+      "counts": [
+        2,
+        1,
+        6,
+        14,
+        39,
+        63,
+        110,
+        131,
+        192,
+        205,
+        207,
+        185,
+        129,
+        86,
+        51,
+        18,
+        10,
+        5,
+        3,
+        3
+      ],
+      "mean": 69.77,
+      "median": 70.02,
+      "std": 19.66,
+      "min": 0.0,
+      "max": 142.22
+    },
+    "temperature": {
+      "bins": [
+        5.1,
+        6.59,
+        8.09,
+        9.58,
+        11.08,
+        12.57,
+        14.07,
+        15.56,
+        17.06,
+        18.55,
+        20.05,
+        21.55,
+        23.04,
+        24.53,
+        26.03,
+        27.52,
+        29.02,
+        30.52,
+        32.01,
+        33.5
+      ],
+      "counts": [
+        61,
+        88,
+        80,
+        86,
+        78,
+        73,
+        71,
+        70,
+        69,
+        66,
+        68,
+        59,
+        66,
+        77,
+        68,
+        64,
+        83,
+        74,
+        88,
+        71
+      ],
+      "mean": 19.98,
+      "median": 19.8,
+      "std": 8.83,
+      "min": 5.1,
+      "max": 35.0
+    },
+    "predicted_aqi": {
+      "bins": [
+        15.0,
+        18.2,
+        21.39,
+        24.59,
+        27.79,
+        30.98,
+        34.18,
+        37.38,
+        40.57,
+        43.77,
+        46.97,
+        50.16,
+        53.36,
+        56.55,
+        59.75,
+        62.95,
+        66.14,
+        69.34,
+        72.54,
+        75.73
+      ],
+      "counts": [
+        4,
+        10,
+        17,
+        30,
+        56,
+        98,
+        115,
+        170,
+        182,
+        193,
+        186,
+        128,
+        118,
+        78,
+        49,
+        8,
+        12,
+        3,
+        0,
+        3
+      ],
+      "mean": 44.5,
+      "median": 44.75,
+      "std": 9.55,
+      "min": 15.0,
+      "max": 78.93
+    }
+  },
+  "correlation_matrix": {
+    "pm2.5": {
+      "pm2.5": 1.0,
+      "pm10": 0.0641,
+      "temperature": 0.0145,
+      "predicted_aqi": 0.5675
+    },
+    "pm10": {
+      "pm2.5": 0.0641,
+      "pm10": 1.0,
+      "temperature": 0.0035,
+      "predicted_aqi": 0.6544
+    },
+    "temperature": {
+      "pm2.5": 0.0145,
+      "pm10": 0.0035,
+      "temperature": 1.0,
+      "predicted_aqi": -0.1712
+    },
+    "predicted_aqi": {
+      "pm2.5": 0.5675,
+      "pm10": 0.6544,
+      "temperature": -0.1712,
+      "predicted_aqi": 1.0
+    }
+  },
+  "actual_vs_predicted": [
+    {
+      "actual": 36.09,
+      "predicted": 44.92,
+      "residual": -8.83,
+      "location": "Istanbul",
+      "pm2_5": 31.74,
+      "pm10": 76.95,
+      "temperature": 20.0
+    },
+    {
+      "actual": 50.9,
+      "predicted": 49.38,
+      "residual": 1.52,
+      "location": "Ankara",
+      "pm2_5": 38.61,
+      "pm10": 76.05,
+      "temperature": 12.2
+    },
+    {
+      "actual": 45.56,
+      "predicted": 51.04,
+      "residual": -5.48,
+      "location": "Ankara",
+      "pm2_5": 39.0,
+      "pm10": 78.31,
+      "temperature": 8.2
+    },
+    {
+      "actual": 54.58,
+      "predicted": 47.93,
+      "residual": 6.65,
+      "location": "Izmir",
+      "pm2_5": 45.45,
+      "pm10": 72.95,
+      "temperature": 32.1
+    },
+    {
+      "actual": 38.84,
+      "predicted": 36.45,
+      "residual": 2.39,
+      "location": "Istanbul",
+      "pm2_5": 31.75,
+      "pm10": 47.74,
+      "temperature": 18.9
+    },
+    {
+      "actual": 51.21,
+      "predicted": 48.13,
+      "residual": 3.08,
+      "location": "Izmir",
+      "pm2_5": 29.94,
+      "pm10": 96.11,
+      "temperature": 26.4
+    },
+    {
+      "actual": 43.72,
+      "predicted": 43.54,
+      "residual": 0.18,
+      "location": "Izmir",
+      "pm2_5": 36.26,
+      "pm10": 60.03,
+      "temperature": 11.6
+    },
+    {
+      "actual": 62.17,
+      "predicted": 51.52,
+      "residual": 10.65,
+      "location": "Istanbul",
+      "pm2_5": 34.56,
+      "pm10": 102.6,
+      "temperature": 32.3
+    },
+    {
+      "actual": 33.42,
+      "predicted": 35.04,
+      "residual": -1.62,
+      "location": "Ankara",
+      "pm2_5": 24.03,
+      "pm10": 59.27,
+      "temperature": 22.1
+    },
+    {
+      "actual": 29.5,
+      "predicted": 34.97,
+      "residual": -5.47,
+      "location": "Bursa",
+      "pm2_5": 31.72,
+      "pm10": 32.67,
+      "temperature": 5.4
+    },
+    {
+      "actual": 45.5,
+      "predicted": 45.25,
+      "residual": 0.25,
+      "location": "Istanbul",
+      "pm2_5": 31.9,
+      "pm10": 74.72,
+      "temperature": 15.4
+    },
+    {
+      "actual": 56.03,
+      "predicted": 44.07,
+      "residual": 11.96,
+      "location": "Istanbul",
+      "pm2_5": 33.33,
+      "pm10": 62.74,
+      "temperature": 7.1
+    },
+    {
+      "actual": 43.51,
+      "predicted": 43.08,
+      "residual": 0.43,
+      "location": "Ankara",
+      "pm2_5": 35.0,
+      "pm10": 59.96,
+      "temperature": 10.6
+    },
+    {
+      "actual": 45.33,
+      "predicted": 49.97,
+      "residual": -4.64,
+      "location": "Bursa",
+      "pm2_5": 39.52,
+      "pm10": 87.35,
+      "temperature": 31.5
+    },
+    {
+      "actual": 39.83,
+      "predicted": 37.85,
+      "residual": 1.98,
+      "location": "Istanbul",
+      "pm2_5": 33.11,
+      "pm10": 45.8,
+      "temperature": 12.4
+    },
+    {
+      "actual": 36.54,
+      "predicted": 37.64,
+      "residual": -1.1,
+      "location": "Ankara",
+      "pm2_5": 13.98,
+      "pm10": 77.93,
+      "temperature": 11.5
+    },
+    {
+      "actual": 38.94,
+      "predicted": 46.35,
+      "residual": -7.41,
+      "location": "Istanbul",
+      "pm2_5": 26.35,
+      "pm10": 83.2,
+      "temperature": 8.5
+    },
+    {
+      "actual": 53.06,
+      "predicted": 51.76,
+      "residual": 1.3,
+      "location": "Izmir",
+      "pm2_5": 51.78,
+      "pm10": 67.91,
+      "temperature": 21.4
+    },
+    {
+      "actual": 53.02,
+      "predicted": 48.2,
+      "residual": 4.82,
+      "location": "Istanbul",
+      "pm2_5": 34.78,
+      "pm10": 76.32,
+      "temperature": 10.3
+    },
+    {
+      "actual": 21.55,
+      "predicted": 32.37,
+      "residual": -10.82,
+      "location": "Bursa",
+      "pm2_5": 5.12,
+      "pm10": 75.5,
+      "temperature": 15.0
+    },
+    {
+      "actual": 42.82,
+      "predicted": 46.45,
+      "residual": -3.63,
+      "location": "Istanbul",
+      "pm2_5": 24.39,
+      "pm10": 91.26,
+      "temperature": 15.1
+    },
+    {
+      "actual": 51.76,
+      "predicted": 53.9,
+      "residual": -2.14,
+      "location": "Ankara",
+      "pm2_5": 33.25,
+      "pm10": 102.01,
+      "temperature": 14.7
+    },
+    {
+      "actual": 37.67,
+      "predicted": 37.24,
+      "residual": 0.43,
+      "location": "Izmir",
+      "pm2_5": 21.52,
+      "pm10": 61.47,
+      "temperature": 8.0
+    },
+    {
+      "actual": 51.61,
+      "predicted": 40.78,
+      "residual": 10.83,
+      "location": "Izmir",
+      "pm2_5": 24.77,
+      "pm10": 80.51,
+      "temperature": 26.9
+    },
+    {
+      "actual": 43.09,
+      "predicted": 48.55,
+      "residual": -5.46,
+      "location": "Istanbul",
+      "pm2_5": 26.76,
+      "pm10": 100.02,
+      "temperature": 23.6
+    },
+    {
+      "actual": 44.1,
+      "predicted": 44.31,
+      "residual": -0.21,
+      "location": "Bursa",
+      "pm2_5": 30.04,
+      "pm10": 70.14,
+      "temperature": 10.2
+    },
+    {
+      "actual": 39.47,
+      "predicted": 50.23,
+      "residual": -10.76,
+      "location": "Bursa",
+      "pm2_5": 25.49,
+      "pm10": 95.1,
+      "temperature": 6.3
+    },
+    {
+      "actual": 53.54,
+      "predicted": 49.01,
+      "residual": 4.53,
+      "location": "Ankara",
+      "pm2_5": 43.16,
+      "pm10": 69.05,
+      "temperature": 15.1
+    },
+    {
+      "actual": 20.86,
+      "predicted": 28.28,
+      "residual": -7.42,
+      "location": "Ankara",
+      "pm2_5": 40.92,
+      "pm10": 0.0,
+      "temperature": 10.3
+    },
+    {
+      "actual": 28.49,
+      "predicted": 30.46,
+      "residual": -1.97,
+      "location": "Ankara",
+      "pm2_5": 20.4,
+      "pm10": 47.28,
+      "temperature": 18.0
+    },
+    {
+      "actual": 57.81,
+      "predicted": 57.28,
+      "residual": 0.53,
+      "location": "Istanbul",
+      "pm2_5": 39.84,
+      "pm10": 114.4,
+      "temperature": 34.4
+    },
+    {
+      "actual": 37.57,
+      "predicted": 40.28,
+      "residual": -2.71,
+      "location": "Izmir",
+      "pm2_5": 36.92,
+      "pm10": 62.47,
+      "temperature": 33.2
+    },
+    {
+      "actual": 34.48,
+      "predicted": 36.8,
+      "residual": -2.32,
+      "location": "Ankara",
+      "pm2_5": 24.11,
+      "pm10": 70.93,
+      "temperature": 30.9
+    },
+    {
+      "actual": 37.38,
+      "predicted": 39.54,
+      "residual": -2.16,
+      "location": "Istanbul",
+      "pm2_5": 18.86,
+      "pm10": 76.9,
+      "temperature": 14.3
+    },
+    {
+      "actual": 32.42,
+      "predicted": 36.35,
+      "residual": -3.93,
+      "location": "Izmir",
+      "pm2_5": 45.04,
+      "pm10": 33.7,
+      "temperature": 30.5
+    },
+    {
+      "actual": 49.09,
+      "predicted": 41.94,
+      "residual": 7.15,
+      "location": "Izmir",
+      "pm2_5": 36.09,
+      "pm10": 61.05,
+      "temperature": 20.7
+    },
+    {
+      "actual": 45.85,
+      "predicted": 49.32,
+      "residual": -3.47,
+      "location": "Izmir",
+      "pm2_5": 38.69,
+      "pm10": 74.2,
+      "temperature": 9.9
+    },
+    {
+      "actual": 61.06,
+      "predicted": 61.08,
+      "residual": -0.02,
+      "location": "Izmir",
+      "pm2_5": 56.0,
+      "pm10": 81.86,
+      "temperature": 6.2
+    },
+    {
+      "actual": 55.79,
+      "predicted": 58.11,
+      "residual": -2.32,
+      "location": "Istanbul",
+      "pm2_5": 51.44,
+      "pm10": 80.22,
+      "temperature": 8.6
+    },
+    {
+      "actual": 38.11,
+      "predicted": 32.82,
+      "residual": 5.29,
+      "location": "Bursa",
+      "pm2_5": 19.11,
+      "pm10": 53.16,
+      "temperature": 14.8
+    },
+    {
+      "actual": 50.61,
+      "predicted": 44.38,
+      "residual": 6.23,
+      "location": "Bursa",
+      "pm2_5": 35.89,
+      "pm10": 75.82,
+      "temperature": 33.1
+    },
+    {
+      "actual": 50.74,
+      "predicted": 55.1,
+      "residual": -4.36,
+      "location": "Istanbul",
+      "pm2_5": 46.51,
+      "pm10": 88.67,
+      "temperature": 23.8
+    },
+    {
+      "actual": 53.46,
+      "predicted": 48.11,
+      "residual": 5.35,
+      "location": "Ankara",
+      "pm2_5": 37.96,
+      "pm10": 75.19,
+      "temperature": 15.6
+    },
+    {
+      "actual": 57.45,
+      "predicted": 50.63,
+      "residual": 6.82,
+      "location": "Ankara",
+      "pm2_5": 47.38,
+      "pm10": 68.01,
+      "temperature": 16.1
+    },
+    {
+      "actual": 52.27,
+      "predicted": 55.43,
+      "residual": -3.16,
+      "location": "Bursa",
+      "pm2_5": 37.69,
+      "pm10": 110.74,
+      "temperature": 34.4
+    },
+    {
+      "actual": 46.91,
+      "predicted": 48.91,
+      "residual": -2.0,
+      "location": "Istanbul",
+      "pm2_5": 44.25,
+      "pm10": 65.33,
+      "temperature": 14.3
+    },
+    {
+      "actual": 47.95,
+      "predicted": 50.91,
+      "residual": -2.96,
+      "location": "Istanbul",
+      "pm2_5": 46.89,
+      "pm10": 74.8,
+      "temperature": 25.1
+    },
+    {
+      "actual": 54.75,
+      "predicted": 47.26,
+      "residual": 7.49,
+      "location": "Ankara",
+      "pm2_5": 30.95,
+      "pm10": 93.53,
+      "temperature": 29.5
+    },
+    {
+      "actual": 44.07,
+      "predicted": 44.78,
+      "residual": -0.71,
+      "location": "Bursa",
+      "pm2_5": 32.3,
+      "pm10": 74.23,
+      "temperature": 19.7
+    },
+    {
+      "actual": 30.41,
+      "predicted": 43.23,
+      "residual": -12.82,
+      "location": "Ankara",
+      "pm2_5": 36.58,
+      "pm10": 59.1,
+      "temperature": 12.6
+    },
+    {
+      "actual": 44.43,
+      "predicted": 48.97,
+      "residual": -4.54,
+      "location": "Ankara",
+      "pm2_5": 43.61,
+      "pm10": 66.46,
+      "temperature": 12.6
+    },
+    {
+      "actual": 43.48,
+      "predicted": 40.42,
+      "residual": 3.06,
+      "location": "Izmir",
+      "pm2_5": 30.04,
+      "pm10": 74.6,
+      "temperature": 33.2
+    },
+    {
+      "actual": 41.96,
+      "predicted": 44.7,
+      "residual": -2.74,
+      "location": "Izmir",
+      "pm2_5": 23.61,
+      "pm10": 87.07,
+      "temperature": 14.1
+    },
+    {
+      "actual": 50.45,
+      "predicted": 53.05,
+      "residual": -2.6,
+      "location": "Istanbul",
+      "pm2_5": 45.27,
+      "pm10": 79.17,
+      "temperature": 16.8
+    },
+    {
+      "actual": 37.75,
+      "predicted": 32.66,
+      "residual": 5.09,
+      "location": "Bursa",
+      "pm2_5": 22.74,
+      "pm10": 51.48,
+      "temperature": 22.3
+    },
+    {
+      "actual": 53.12,
+      "predicted": 51.04,
+      "residual": 2.08,
+      "location": "Ankara",
+      "pm2_5": 49.13,
+      "pm10": 73.13,
+      "temperature": 26.1
+    },
+    {
+      "actual": 59.99,
+      "predicted": 49.27,
+      "residual": 10.72,
+      "location": "Izmir",
+      "pm2_5": 36.17,
+      "pm10": 80.73,
+      "temperature": 13.5
+    },
+    {
+      "actual": 48.01,
+      "predicted": 36.46,
+      "residual": 11.55,
+      "location": "Ankara",
+      "pm2_5": 28.06,
+      "pm10": 54.64,
+      "temperature": 18.3
+    },
+    {
+      "actual": 46.23,
+      "predicted": 42.23,
+      "residual": 4.0,
+      "location": "Istanbul",
+      "pm2_5": 45.5,
+      "pm10": 46.79,
+      "temperature": 23.3
+    },
+    {
+      "actual": 31.63,
+      "predicted": 42.16,
+      "residual": -10.53,
+      "location": "Istanbul",
+      "pm2_5": 8.18,
+      "pm10": 99.85,
+      "temperature": 8.4
+    },
+    {
+      "actual": 39.96,
+      "predicted": 43.9,
+      "residual": -3.94,
+      "location": "Ankara",
+      "pm2_5": 39.23,
+      "pm10": 65.6,
+      "temperature": 25.6
+    },
+    {
+      "actual": 43.74,
+      "predicted": 54.57,
+      "residual": -10.83,
+      "location": "Bursa",
+      "pm2_5": 37.37,
+      "pm10": 97.34,
+      "temperature": 17.9
+    },
+    {
+      "actual": 45.51,
+      "predicted": 46.93,
+      "residual": -1.42,
+      "location": "Ankara",
+      "pm2_5": 40.53,
+      "pm10": 72.7,
+      "temperature": 24.3
+    },
+    {
+      "actual": 34.97,
+      "predicted": 33.22,
+      "residual": 1.75,
+      "location": "Ankara",
+      "pm2_5": 30.19,
+      "pm10": 49.95,
+      "temperature": 32.9
+    },
+    {
+      "actual": 55.79,
+      "predicted": 44.09,
+      "residual": 11.7,
+      "location": "Bursa",
+      "pm2_5": 33.84,
+      "pm10": 75.69,
+      "temperature": 29.2
+    },
+    {
+      "actual": 36.32,
+      "predicted": 35.11,
+      "residual": 1.21,
+      "location": "Bursa",
+      "pm2_5": 33.72,
+      "pm10": 46.66,
+      "temperature": 30.6
+    },
+    {
+      "actual": 42.98,
+      "predicted": 44.24,
+      "residual": -1.26,
+      "location": "Izmir",
+      "pm2_5": 40.17,
+      "pm10": 60.27,
+      "temperature": 18.3
+    },
+    {
+      "actual": 45.57,
+      "predicted": 40.72,
+      "residual": 4.85,
+      "location": "Bursa",
+      "pm2_5": 20.33,
+      "pm10": 72.92,
+      "temperature": 7.8
+    },
+    {
+      "actual": 53.82,
+      "predicted": 56.43,
+      "residual": -2.61,
+      "location": "Bursa",
+      "pm2_5": 48.93,
+      "pm10": 83.16,
+      "temperature": 16.7
+    },
+    {
+      "actual": 46.24,
+      "predicted": 43.21,
+      "residual": 3.03,
+      "location": "Bursa",
+      "pm2_5": 35.92,
+      "pm10": 62.56,
+      "temperature": 19.3
+    },
+    {
+      "actual": 42.98,
+      "predicted": 43.39,
+      "residual": -0.41,
+      "location": "Izmir",
+      "pm2_5": 30.51,
+      "pm10": 70.11,
+      "temperature": 12.8
+    },
+    {
+      "actual": 56.34,
+      "predicted": 52.37,
+      "residual": 3.97,
+      "location": "Ankara",
+      "pm2_5": 44.48,
+      "pm10": 82.0,
+      "temperature": 20.9
+    },
+    {
+      "actual": 39.93,
+      "predicted": 36.57,
+      "residual": 3.36,
+      "location": "Bursa",
+      "pm2_5": 26.68,
+      "pm10": 61.37,
+      "temperature": 27.4
+    },
+    {
+      "actual": 53.14,
+      "predicted": 53.89,
+      "residual": -0.75,
+      "location": "Istanbul",
+      "pm2_5": 48.19,
+      "pm10": 83.49,
+      "temperature": 26.4
+    },
+    {
+      "actual": 54.37,
+      "predicted": 50.23,
+      "residual": 4.14,
+      "location": "Izmir",
+      "pm2_5": 47.76,
+      "pm10": 74.42,
+      "temperature": 28.6
+    },
+    {
+      "actual": 27.71,
+      "predicted": 32.73,
+      "residual": -5.02,
+      "location": "Izmir",
+      "pm2_5": 15.73,
+      "pm10": 65.94,
+      "temperature": 22.6
+    },
+    {
+      "actual": 53.84,
+      "predicted": 55.03,
+      "residual": -1.19,
+      "location": "Izmir",
+      "pm2_5": 58.37,
+      "pm10": 61.23,
+      "temperature": 11.7
+    },
+    {
+      "actual": 54.78,
+      "predicted": 56.73,
+      "residual": -1.95,
+      "location": "Izmir",
+      "pm2_5": 49.76,
+      "pm10": 91.65,
+      "temperature": 26.8
+    },
+    {
+      "actual": 53.13,
+      "predicted": 50.12,
+      "residual": 3.01,
+      "location": "Istanbul",
+      "pm2_5": 40.78,
+      "pm10": 77.77,
+      "temperature": 18.0
+    },
+    {
+      "actual": 24.08,
+      "predicted": 26.99,
+      "residual": -2.91,
+      "location": "Bursa",
+      "pm2_5": 15.41,
+      "pm10": 52.66,
+      "temperature": 33.9
+    },
+    {
+      "actual": 68.6,
+      "predicted": 65.48,
+      "residual": 3.12,
+      "location": "Bursa",
+      "pm2_5": 39.41,
+      "pm10": 125.3,
+      "temperature": 10.1
+    },
+    {
+      "actual": 38.45,
+      "predicted": 48.05,
+      "residual": -9.6,
+      "location": "Izmir",
+      "pm2_5": 37.86,
+      "pm10": 71.34,
+      "temperature": 9.9
+    },
+    {
+      "actual": 50.94,
+      "predicted": 45.69,
+      "residual": 5.25,
+      "location": "Izmir",
+      "pm2_5": 22.29,
+      "pm10": 87.22,
+      "temperature": 6.0
+    },
+    {
+      "actual": 51.64,
+      "predicted": 43.76,
+      "residual": 7.88,
+      "location": "Izmir",
+      "pm2_5": 34.44,
+      "pm10": 67.91,
+      "temperature": 17.6
+    },
+    {
+      "actual": 35.22,
+      "predicted": 36.7,
+      "residual": -1.48,
+      "location": "Istanbul",
+      "pm2_5": 26.69,
+      "pm10": 66.78,
+      "temperature": 33.2
+    },
+    {
+      "actual": 31.54,
+      "predicted": 33.55,
+      "residual": -2.01,
+      "location": "Istanbul",
+      "pm2_5": 17.1,
+      "pm10": 57.96,
+      "temperature": 11.6
+    },
+    {
+      "actual": 42.21,
+      "predicted": 47.25,
+      "residual": -5.04,
+      "location": "Izmir",
+      "pm2_5": 51.65,
+      "pm10": 61.3,
+      "temperature": 33.8
+    },
+    {
+      "actual": 46.52,
+      "predicted": 49.85,
+      "residual": -3.33,
+      "location": "Bursa",
+      "pm2_5": 36.5,
+      "pm10": 78.11,
+      "temperature": 10.7
+    },
+    {
+      "actual": 42.31,
+      "predicted": 35.54,
+      "residual": 6.77,
+      "location": "Izmir",
+      "pm2_5": 44.33,
+      "pm10": 35.17,
+      "temperature": 35.0
+    },
+    {
+      "actual": 52.44,
+      "predicted": 51.04,
+      "residual": 1.4,
+      "location": "Istanbul",
+      "pm2_5": 33.58,
+      "pm10": 84.75,
+      "temperature": 5.6
+    },
+    {
+      "actual": 46.32,
+      "predicted": 46.07,
+      "residual": 0.25,
+      "location": "Istanbul",
+      "pm2_5": 39.29,
+      "pm10": 65.73,
+      "temperature": 16.6
+    },
+    {
+      "actual": 47.79,
+      "predicted": 51.25,
+      "residual": -3.46,
+      "location": "Bursa",
+      "pm2_5": 44.86,
+      "pm10": 75.03,
+      "temperature": 20.2
+    },
+    {
+      "actual": 37.08,
+      "predicted": 38.89,
+      "residual": -1.81,
+      "location": "Izmir",
+      "pm2_5": 41.0,
+      "pm10": 51.48,
+      "temperature": 34.1
+    },
+    {
+      "actual": 43.41,
+      "predicted": 43.3,
+      "residual": 0.11,
+      "location": "Izmir",
+      "pm2_5": 35.36,
+      "pm10": 59.49,
+      "temperature": 9.7
+    },
+    {
+      "actual": 44.81,
+      "predicted": 45.2,
+      "residual": -0.39,
+      "location": "Izmir",
+      "pm2_5": 34.44,
+      "pm10": 79.83,
+      "temperature": 28.2
+    },
+    {
+      "actual": 46.55,
+      "predicted": 41.02,
+      "residual": 5.53,
+      "location": "Izmir",
+      "pm2_5": 42.91,
+      "pm10": 55.45,
+      "temperature": 34.2
+    },
+    {
+      "actual": 48.13,
+      "predicted": 48.42,
+      "residual": -0.29,
+      "location": "Bursa",
+      "pm2_5": 36.87,
+      "pm10": 79.93,
+      "temperature": 21.5
+    },
+    {
+      "actual": 62.76,
+      "predicted": 61.25,
+      "residual": 1.51,
+      "location": "Ankara",
+      "pm2_5": 51.08,
+      "pm10": 90.16,
+      "temperature": 5.3
+    },
+    {
+      "actual": 39.25,
+      "predicted": 36.84,
+      "residual": 2.41,
+      "location": "Istanbul",
+      "pm2_5": 35.26,
+      "pm10": 49.09,
+      "temperature": 27.8
+    },
+    {
+      "actual": 49.25,
+      "predicted": 50.37,
+      "residual": -1.12,
+      "location": "Istanbul",
+      "pm2_5": 45.55,
+      "pm10": 63.34,
+      "temperature": 7.3
+    },
+    {
+      "actual": 43.46,
+      "predicted": 44.1,
+      "residual": -0.64,
+      "location": "Izmir",
+      "pm2_5": 33.52,
+      "pm10": 68.04,
+      "temperature": 13.8
+    },
+    {
+      "actual": 46.33,
+      "predicted": 47.4,
+      "residual": -1.07,
+      "location": "Istanbul",
+      "pm2_5": 38.64,
+      "pm10": 65.14,
+      "temperature": 7.4
+    },
+    {
+      "actual": 34.11,
+      "predicted": 44.78,
+      "residual": -10.67,
+      "location": "Izmir",
+      "pm2_5": 50.93,
+      "pm10": 51.89,
+      "temperature": 30.3
+    },
+    {
+      "actual": 39.61,
+      "predicted": 42.82,
+      "residual": -3.21,
+      "location": "Bursa",
+      "pm2_5": 25.41,
+      "pm10": 72.05,
+      "temperature": 8.8
+    },
+    {
+      "actual": 39.36,
+      "predicted": 33.94,
+      "residual": 5.42,
+      "location": "Istanbul",
+      "pm2_5": 31.05,
+      "pm10": 49.97,
+      "temperature": 33.0
+    },
+    {
+      "actual": 43.77,
+      "predicted": 45.85,
+      "residual": -2.08,
+      "location": "Istanbul",
+      "pm2_5": 18.62,
+      "pm10": 96.75,
+      "temperature": 11.7
+    },
+    {
+      "actual": 46.73,
+      "predicted": 54.37,
+      "residual": -7.64,
+      "location": "Izmir",
+      "pm2_5": 53.5,
+      "pm10": 80.34,
+      "temperature": 31.2
+    },
+    {
+      "actual": 54.62,
+      "predicted": 52.84,
+      "residual": 1.78,
+      "location": "Istanbul",
+      "pm2_5": 40.8,
+      "pm10": 93.7,
+      "temperature": 28.2
+    },
+    {
+      "actual": 50.81,
+      "predicted": 49.14,
+      "residual": 1.67,
+      "location": "Bursa",
+      "pm2_5": 43.17,
+      "pm10": 79.58,
+      "temperature": 33.3
+    },
+    {
+      "actual": 48.04,
+      "predicted": 43.95,
+      "residual": 4.09,
+      "location": "Istanbul",
+      "pm2_5": 44.2,
+      "pm10": 60.56,
+      "temperature": 31.9
+    },
+    {
+      "actual": 47.04,
+      "predicted": 49.13,
+      "residual": -2.09,
+      "location": "Istanbul",
+      "pm2_5": 27.16,
+      "pm10": 92.36,
+      "temperature": 10.3
+    },
+    {
+      "actual": 55.7,
+      "predicted": 55.78,
+      "residual": -0.08,
+      "location": "Istanbul",
+      "pm2_5": 53.62,
+      "pm10": 80.15,
+      "temperature": 25.7
+    },
+    {
+      "actual": 52.72,
+      "predicted": 51.88,
+      "residual": 0.84,
+      "location": "Bursa",
+      "pm2_5": 54.48,
+      "pm10": 64.37,
+      "temperature": 25.5
+    },
+    {
+      "actual": 39.42,
+      "predicted": 38.88,
+      "residual": 0.54,
+      "location": "Ankara",
+      "pm2_5": 32.81,
+      "pm10": 64.72,
+      "temperature": 33.2
+    },
+    {
+      "actual": 56.28,
+      "predicted": 57.79,
+      "residual": -1.51,
+      "location": "Izmir",
+      "pm2_5": 53.39,
+      "pm10": 77.92,
+      "temperature": 10.2
+    },
+    {
+      "actual": 55.48,
+      "predicted": 55.97,
+      "residual": -0.49,
+      "location": "Istanbul",
+      "pm2_5": 44.37,
+      "pm10": 88.11,
+      "temperature": 13.2
+    },
+    {
+      "actual": 47.22,
+      "predicted": 53.28,
+      "residual": -6.06,
+      "location": "Istanbul",
+      "pm2_5": 53.41,
+      "pm10": 67.94,
+      "temperature": 19.5
+    },
+    {
+      "actual": 47.74,
+      "predicted": 46.28,
+      "residual": 1.46,
+      "location": "Istanbul",
+      "pm2_5": 25.85,
+      "pm10": 86.35,
+      "temperature": 12.3
+    },
+    {
+      "actual": 38.0,
+      "predicted": 50.21,
+      "residual": -12.21,
+      "location": "Istanbul",
+      "pm2_5": 53.47,
+      "pm10": 51.72,
+      "temperature": 10.8
+    },
+    {
+      "actual": 57.35,
+      "predicted": 51.17,
+      "residual": 6.18,
+      "location": "Istanbul",
+      "pm2_5": 38.2,
+      "pm10": 78.83,
+      "temperature": 7.8
+    },
+    {
+      "actual": 46.93,
+      "predicted": 44.86,
+      "residual": 2.07,
+      "location": "Bursa",
+      "pm2_5": 35.48,
+      "pm10": 62.33,
+      "temperature": 9.6
+    },
+    {
+      "actual": 50.59,
+      "predicted": 50.23,
+      "residual": 0.36,
+      "location": "Bursa",
+      "pm2_5": 44.02,
+      "pm10": 74.96,
+      "temperature": 23.1
+    },
+    {
+      "actual": 15.0,
+      "predicted": 21.55,
+      "residual": -6.55,
+      "location": "Izmir",
+      "pm2_5": 13.01,
+      "pm10": 37.27,
+      "temperature": 29.0
+    },
+    {
+      "actual": 38.75,
+      "predicted": 35.14,
+      "residual": 3.61,
+      "location": "Izmir",
+      "pm2_5": 29.26,
+      "pm10": 52.03,
+      "temperature": 24.0
+    },
+    {
+      "actual": 36.01,
+      "predicted": 36.24,
+      "residual": -0.23,
+      "location": "Ankara",
+      "pm2_5": 21.52,
+      "pm10": 75.94,
+      "temperature": 34.6
+    },
+    {
+      "actual": 57.97,
+      "predicted": 46.7,
+      "residual": 11.27,
+      "location": "Istanbul",
+      "pm2_5": 21.29,
+      "pm10": 105.82,
+      "temperature": 27.7
+    },
+    {
+      "actual": 61.57,
+      "predicted": 49.91,
+      "residual": 11.66,
+      "location": "Izmir",
+      "pm2_5": 38.42,
+      "pm10": 87.65,
+      "temperature": 26.3
+    },
+    {
+      "actual": 56.73,
+      "predicted": 51.5,
+      "residual": 5.23,
+      "location": "Ankara",
+      "pm2_5": 50.5,
+      "pm10": 63.68,
+      "temperature": 13.2
+    },
+    {
+      "actual": 57.01,
+      "predicted": 44.34,
+      "residual": 12.67,
+      "location": "Izmir",
+      "pm2_5": 30.15,
+      "pm10": 81.96,
+      "temperature": 24.8
+    },
+    {
+      "actual": 65.25,
+      "predicted": 60.41,
+      "residual": 4.84,
+      "location": "Ankara",
+      "pm2_5": 53.01,
+      "pm10": 85.55,
+      "temperature": 7.5
+    },
+    {
+      "actual": 47.5,
+      "predicted": 52.49,
+      "residual": -4.99,
+      "location": "Izmir",
+      "pm2_5": 34.09,
+      "pm10": 94.87,
+      "temperature": 13.2
+    },
+    {
+      "actual": 41.94,
+      "predicted": 44.78,
+      "residual": -2.84,
+      "location": "Ankara",
+      "pm2_5": 40.6,
+      "pm10": 62.32,
+      "temperature": 19.8
+    },
+    {
+      "actual": 39.96,
+      "predicted": 35.44,
+      "residual": 4.52,
+      "location": "Ankara",
+      "pm2_5": 24.35,
+      "pm10": 60.92,
+      "temperature": 23.4
+    },
+    {
+      "actual": 22.0,
+      "predicted": 30.25,
+      "residual": -8.25,
+      "location": "Izmir",
+      "pm2_5": 30.56,
+      "pm10": 40.31,
+      "temperature": 34.3
+    },
+    {
+      "actual": 36.42,
+      "predicted": 43.32,
+      "residual": -6.9,
+      "location": "Istanbul",
+      "pm2_5": 32.11,
+      "pm10": 64.24,
+      "temperature": 10.0
+    },
+    {
+      "actual": 43.76,
+      "predicted": 40.56,
+      "residual": 3.2,
+      "location": "Izmir",
+      "pm2_5": 37.4,
+      "pm10": 57.09,
+      "temperature": 25.0
+    },
+    {
+      "actual": 31.73,
+      "predicted": 33.07,
+      "residual": -1.34,
+      "location": "Istanbul",
+      "pm2_5": 32.52,
+      "pm10": 39.71,
+      "temperature": 25.8
+    },
+    {
+      "actual": 43.32,
+      "predicted": 49.12,
+      "residual": -5.8,
+      "location": "Bursa",
+      "pm2_5": 35.74,
+      "pm10": 79.83,
+      "temperature": 15.0
+    },
+    {
+      "actual": 47.65,
+      "predicted": 33.5,
+      "residual": 14.15,
+      "location": "Ankara",
+      "pm2_5": 19.57,
+      "pm10": 55.49,
+      "temperature": 12.9
+    },
+    {
+      "actual": 34.21,
+      "predicted": 38.27,
+      "residual": -4.06,
+      "location": "Bursa",
+      "pm2_5": 44.85,
+      "pm10": 40.54,
+      "temperature": 33.8
+    },
+    {
+      "actual": 41.82,
+      "predicted": 41.6,
+      "residual": 0.22,
+      "location": "Bursa",
+      "pm2_5": 34.92,
+      "pm10": 65.01,
+      "temperature": 28.5
+    },
+    {
+      "actual": 41.44,
+      "predicted": 44.03,
+      "residual": -2.59,
+      "location": "Izmir",
+      "pm2_5": 45.48,
+      "pm10": 58.75,
+      "temperature": 30.5
+    },
+    {
+      "actual": 49.67,
+      "predicted": 45.31,
+      "residual": 4.36,
+      "location": "Ankara",
+      "pm2_5": 27.3,
+      "pm10": 77.74,
+      "temperature": 6.5
+    },
+    {
+      "actual": 25.97,
+      "predicted": 27.74,
+      "residual": -1.77,
+      "location": "Istanbul",
+      "pm2_5": 18.45,
+      "pm10": 47.21,
+      "temperature": 28.1
+    },
+    {
+      "actual": 39.91,
+      "predicted": 43.67,
+      "residual": -3.76,
+      "location": "Bursa",
+      "pm2_5": 28.63,
+      "pm10": 71.84,
+      "temperature": 12.4
+    },
+    {
+      "actual": 43.52,
+      "predicted": 46.5,
+      "residual": -2.98,
+      "location": "Istanbul",
+      "pm2_5": 31.47,
+      "pm10": 76.83,
+      "temperature": 11.2
+    },
+    {
+      "actual": 53.72,
+      "predicted": 47.9,
+      "residual": 5.82,
+      "location": "Bursa",
+      "pm2_5": 30.47,
+      "pm10": 80.31,
+      "temperature": 8.5
+    },
+    {
+      "actual": 41.93,
+      "predicted": 37.65,
+      "residual": 4.28,
+      "location": "Izmir",
+      "pm2_5": 41.14,
+      "pm10": 39.82,
+      "temperature": 23.3
+    },
+    {
+      "actual": 45.34,
+      "predicted": 44.79,
+      "residual": 0.55,
+      "location": "Istanbul",
+      "pm2_5": 36.25,
+      "pm10": 68.07,
+      "temperature": 18.8
+    },
+    {
+      "actual": 56.12,
+      "predicted": 57.98,
+      "residual": -1.86,
+      "location": "Istanbul",
+      "pm2_5": 48.92,
+      "pm10": 90.1,
+      "temperature": 17.6
+    },
+    {
+      "actual": 47.85,
+      "predicted": 50.49,
+      "residual": -2.64,
+      "location": "Ankara",
+      "pm2_5": 36.35,
+      "pm10": 96.63,
+      "temperature": 31.6
+    },
+    {
+      "actual": 54.1,
+      "predicted": 52.63,
+      "residual": 1.47,
+      "location": "Istanbul",
+      "pm2_5": 51.63,
+      "pm10": 60.74,
+      "temperature": 7.5
+    },
+    {
+      "actual": 41.77,
+      "predicted": 47.03,
+      "residual": -5.26,
+      "location": "Ankara",
+      "pm2_5": 29.34,
+      "pm10": 80.6,
+      "temperature": 7.3
+    },
+    {
+      "actual": 50.2,
+      "predicted": 46.78,
+      "residual": 3.42,
+      "location": "Izmir",
+      "pm2_5": 31.74,
+      "pm10": 82.41,
+      "temperature": 17.3
+    },
+    {
+      "actual": 55.11,
+      "predicted": 47.15,
+      "residual": 7.96,
+      "location": "Izmir",
+      "pm2_5": 38.53,
+      "pm10": 67.71,
+      "temperature": 10.7
+    },
+    {
+      "actual": 31.5,
+      "predicted": 29.21,
+      "residual": 2.29,
+      "location": "Izmir",
+      "pm2_5": 35.36,
+      "pm10": 27.47,
+      "temperature": 32.5
+    },
+    {
+      "actual": 76.01,
+      "predicted": 75.16,
+      "residual": 0.85,
+      "location": "Bursa",
+      "pm2_5": 51.4,
+      "pm10": 142.22,
+      "temperature": 17.2
+    },
+    {
+      "actual": 46.3,
+      "predicted": 50.56,
+      "residual": -4.26,
+      "location": "Bursa",
+      "pm2_5": 29.41,
+      "pm10": 90.44,
+      "temperature": 7.6
+    },
+    {
+      "actual": 48.68,
+      "predicted": 46.96,
+      "residual": 1.72,
+      "location": "Istanbul",
+      "pm2_5": 25.75,
+      "pm10": 100.02,
+      "temperature": 29.0
+    },
+    {
+      "actual": 39.57,
+      "predicted": 39.55,
+      "residual": 0.02,
+      "location": "Ankara",
+      "pm2_5": 27.56,
+      "pm10": 75.94,
+      "temperature": 33.3
+    },
+    {
+      "actual": 33.08,
+      "predicted": 34.68,
+      "residual": -1.6,
+      "location": "Istanbul",
+      "pm2_5": 35.69,
+      "pm10": 40.75,
+      "temperature": 27.3
+    },
+    {
+      "actual": 39.66,
+      "predicted": 38.34,
+      "residual": 1.32,
+      "location": "Izmir",
+      "pm2_5": 37.66,
+      "pm10": 39.06,
+      "temperature": 9.9
+    },
+    {
+      "actual": 41.38,
+      "predicted": 49.08,
+      "residual": -7.7,
+      "location": "Bursa",
+      "pm2_5": 30.88,
+      "pm10": 98.35,
+      "temperature": 30.5
+    },
+    {
+      "actual": 59.12,
+      "predicted": 54.1,
+      "residual": 5.02,
+      "location": "Ankara",
+      "pm2_5": 48.16,
+      "pm10": 89.82,
+      "temperature": 33.2
+    },
+    {
+      "actual": 42.57,
+      "predicted": 45.31,
+      "residual": -2.74,
+      "location": "Bursa",
+      "pm2_5": 45.28,
+      "pm10": 49.65,
+      "temperature": 13.2
+    },
+    {
+      "actual": 45.6,
+      "predicted": 52.32,
+      "residual": -6.72,
+      "location": "Bursa",
+      "pm2_5": 41.49,
+      "pm10": 87.61,
+      "temperature": 25.1
+    },
+    {
+      "actual": 33.17,
+      "predicted": 41.88,
+      "residual": -8.71,
+      "location": "Ankara",
+      "pm2_5": 15.96,
+      "pm10": 87.74,
+      "temperature": 9.9
+    },
+    {
+      "actual": 53.51,
+      "predicted": 44.96,
+      "residual": 8.55,
+      "location": "Ankara",
+      "pm2_5": 35.87,
+      "pm10": 66.33,
+      "temperature": 12.9
+    },
+    {
+      "actual": 47.31,
+      "predicted": 46.64,
+      "residual": 0.67,
+      "location": "Izmir",
+      "pm2_5": 37.19,
+      "pm10": 65.94,
+      "temperature": 7.2
+    },
+    {
+      "actual": 44.06,
+      "predicted": 47.21,
+      "residual": -3.15,
+      "location": "Bursa",
+      "pm2_5": 39.17,
+      "pm10": 62.23,
+      "temperature": 7.0
+    },
+    {
+      "actual": 54.17,
+      "predicted": 46.16,
+      "residual": 8.01,
+      "location": "Ankara",
+      "pm2_5": 30.87,
+      "pm10": 73.67,
+      "temperature": 5.2
+    },
+    {
+      "actual": 27.59,
+      "predicted": 32.02,
+      "residual": -4.43,
+      "location": "Bursa",
+      "pm2_5": 29.4,
+      "pm10": 41.67,
+      "temperature": 27.7
+    },
+    {
+      "actual": 38.45,
+      "predicted": 38.11,
+      "residual": 0.34,
+      "location": "Ankara",
+      "pm2_5": 43.75,
+      "pm10": 31.16,
+      "temperature": 14.7
+    },
+    {
+      "actual": 64.17,
+      "predicted": 56.56,
+      "residual": 7.61,
+      "location": "Bursa",
+      "pm2_5": 46.45,
+      "pm10": 94.46,
+      "temperature": 26.6
+    },
+    {
+      "actual": 29.99,
+      "predicted": 35.53,
+      "residual": -5.54,
+      "location": "Bursa",
+      "pm2_5": 28.46,
+      "pm10": 59.2,
+      "temperature": 33.9
+    },
+    {
+      "actual": 33.09,
+      "predicted": 35.71,
+      "residual": -2.62,
+      "location": "Bursa",
+      "pm2_5": 28.12,
+      "pm10": 51.0,
+      "temperature": 19.9
+    },
+    {
+      "actual": 49.93,
+      "predicted": 47.29,
+      "residual": 2.64,
+      "location": "Bursa",
+      "pm2_5": 47.41,
+      "pm10": 60.34,
+      "temperature": 24.6
+    },
+    {
+      "actual": 49.49,
+      "predicted": 45.85,
+      "residual": 3.64,
+      "location": "Ankara",
+      "pm2_5": 36.34,
+      "pm10": 73.29,
+      "temperature": 20.0
+    },
+    {
+      "actual": 41.57,
+      "predicted": 44.98,
+      "residual": -3.41,
+      "location": "Ankara",
+      "pm2_5": 27.2,
+      "pm10": 79.41,
+      "temperature": 10.4
+    },
+    {
+      "actual": 54.93,
+      "predicted": 51.53,
+      "residual": 3.4,
+      "location": "Izmir",
+      "pm2_5": 42.46,
+      "pm10": 86.16,
+      "temperature": 26.2
+    },
+    {
+      "actual": 49.84,
+      "predicted": 43.64,
+      "residual": 6.2,
+      "location": "Istanbul",
+      "pm2_5": 34.75,
+      "pm10": 64.59,
+      "temperature": 15.6
+    },
+    {
+      "actual": 31.29,
+      "predicted": 34.76,
+      "residual": -3.47,
+      "location": "Istanbul",
+      "pm2_5": 24.85,
+      "pm10": 64.24,
+      "temperature": 34.5
+    },
+    {
+      "actual": 62.83,
+      "predicted": 49.17,
+      "residual": 13.66,
+      "location": "Bursa",
+      "pm2_5": 34.54,
+      "pm10": 81.29,
+      "temperature": 13.9
+    },
+    {
+      "actual": 66.15,
+      "predicted": 61.75,
+      "residual": 4.4,
+      "location": "Ankara",
+      "pm2_5": 46.15,
+      "pm10": 104.02,
+      "temperature": 11.0
+    },
+    {
+      "actual": 46.28,
+      "predicted": 48.22,
+      "residual": -1.94,
+      "location": "Izmir",
+      "pm2_5": 40.25,
+      "pm10": 77.52,
+      "temperature": 24.3
+    },
+    {
+      "actual": 55.27,
+      "predicted": 53.92,
+      "residual": 1.35,
+      "location": "Bursa",
+      "pm2_5": 39.09,
+      "pm10": 100.35,
+      "temperature": 30.0
+    },
+    {
+      "actual": 41.61,
+      "predicted": 45.78,
+      "residual": -4.17,
+      "location": "Ankara",
+      "pm2_5": 48.07,
+      "pm10": 60.46,
+      "temperature": 30.9
+    },
+    {
+      "actual": 45.23,
+      "predicted": 45.19,
+      "residual": 0.04,
+      "location": "Izmir",
+      "pm2_5": 27.83,
+      "pm10": 94.52,
+      "temperature": 33.4
+    },
+    {
+      "actual": 60.78,
+      "predicted": 51.15,
+      "residual": 9.63,
+      "location": "Izmir",
+      "pm2_5": 31.73,
+      "pm10": 107.39,
+      "temperature": 32.6
+    },
+    {
+      "actual": 42.71,
+      "predicted": 47.02,
+      "residual": -4.31,
+      "location": "Bursa",
+      "pm2_5": 31.04,
+      "pm10": 77.05,
+      "temperature": 9.5
+    },
+    {
+      "actual": 38.45,
+      "predicted": 38.41,
+      "residual": 0.04,
+      "location": "Istanbul",
+      "pm2_5": 37.86,
+      "pm10": 53.64,
+      "temperature": 33.3
+    },
+    {
+      "actual": 41.25,
+      "predicted": 44.33,
+      "residual": -3.08,
+      "location": "Ankara",
+      "pm2_5": 53.67,
+      "pm10": 30.89,
+      "temperature": 8.2
+    },
+    {
+      "actual": 54.59,
+      "predicted": 49.26,
+      "residual": 5.33,
+      "location": "Izmir",
+      "pm2_5": 35.97,
+      "pm10": 89.41,
+      "temperature": 26.0
+    },
+    {
+      "actual": 55.69,
+      "predicted": 54.44,
+      "residual": 1.25,
+      "location": "Izmir",
+      "pm2_5": 29.2,
+      "pm10": 105.55,
+      "temperature": 7.0
+    },
+    {
+      "actual": 43.83,
+      "predicted": 37.55,
+      "residual": 6.28,
+      "location": "Izmir",
+      "pm2_5": 39.06,
+      "pm10": 44.15,
+      "temperature": 25.0
+    },
+    {
+      "actual": 38.96,
+      "predicted": 43.16,
+      "residual": -4.2,
+      "location": "Bursa",
+      "pm2_5": 33.66,
+      "pm10": 61.27,
+      "temperature": 11.9
+    },
+    {
+      "actual": 41.3,
+      "predicted": 44.96,
+      "residual": -3.66,
+      "location": "Ankara",
+      "pm2_5": 41.01,
+      "pm10": 63.98,
+      "temperature": 22.4
+    },
+    {
+      "actual": 45.11,
+      "predicted": 44.95,
+      "residual": 0.16,
+      "location": "Izmir",
+      "pm2_5": 29.63,
+      "pm10": 76.78,
+      "temperature": 12.7
+    },
+    {
+      "actual": 41.02,
+      "predicted": 48.47,
+      "residual": -7.45,
+      "location": "Istanbul",
+      "pm2_5": 39.0,
+      "pm10": 70.93,
+      "temperature": 11.6
+    },
+    {
+      "actual": 32.48,
+      "predicted": 36.14,
+      "residual": -3.66,
+      "location": "Izmir",
+      "pm2_5": 22.6,
+      "pm10": 71.98,
+      "temperature": 31.9
+    },
+    {
+      "actual": 48.47,
+      "predicted": 51.75,
+      "residual": -3.28,
+      "location": "Bursa",
+      "pm2_5": 38.33,
+      "pm10": 83.96,
+      "temperature": 14.5
+    },
+    {
+      "actual": 26.82,
+      "predicted": 31.96,
+      "residual": -5.14,
+      "location": "Izmir",
+      "pm2_5": 34.4,
+      "pm10": 39.6,
+      "temperature": 34.4
+    },
+    {
+      "actual": 47.81,
+      "predicted": 40.5,
+      "residual": 7.31,
+      "location": "Ankara",
+      "pm2_5": 26.11,
+      "pm10": 80.91,
+      "temperature": 32.3
+    },
+    {
+      "actual": 56.51,
+      "predicted": 55.96,
+      "residual": 0.55,
+      "location": "Bursa",
+      "pm2_5": 50.22,
+      "pm10": 75.29,
+      "temperature": 10.6
+    },
+    {
+      "actual": 55.45,
+      "predicted": 47.83,
+      "residual": 7.62,
+      "location": "Izmir",
+      "pm2_5": 49.51,
+      "pm10": 62.8,
+      "temperature": 27.7
+    },
+    {
+      "actual": 53.0,
+      "predicted": 41.26,
+      "residual": 11.74,
+      "location": "Izmir",
+      "pm2_5": 29.91,
+      "pm10": 70.35,
+      "temperature": 22.3
+    },
+    {
+      "actual": 46.24,
+      "predicted": 46.6,
+      "residual": -0.36,
+      "location": "Ankara",
+      "pm2_5": 28.68,
+      "pm10": 86.52,
+      "temperature": 16.6
+    },
+    {
+      "actual": 37.95,
+      "predicted": 39.99,
+      "residual": -2.04,
+      "location": "Bursa",
+      "pm2_5": 31.07,
+      "pm10": 57.22,
+      "temperature": 15.2
+    },
+    {
+      "actual": 59.81,
+      "predicted": 54.88,
+      "residual": 4.93,
+      "location": "Izmir",
+      "pm2_5": 49.65,
+      "pm10": 76.72,
+      "temperature": 13.5
+    },
+    {
+      "actual": 53.31,
+      "predicted": 45.08,
+      "residual": 8.23,
+      "location": "Istanbul",
+      "pm2_5": 38.18,
+      "pm10": 61.55,
+      "temperature": 12.5
+    },
+    {
+      "actual": 55.19,
+      "predicted": 50.29,
+      "residual": 4.9,
+      "location": "Izmir",
+      "pm2_5": 32.01,
+      "pm10": 87.03,
+      "temperature": 7.3
+    },
+    {
+      "actual": 46.2,
+      "predicted": 46.64,
+      "residual": -0.44,
+      "location": "Istanbul",
+      "pm2_5": 39.47,
+      "pm10": 72.39,
+      "temperature": 24.1
+    },
+    {
+      "actual": 40.63,
+      "predicted": 41.05,
+      "residual": -0.42,
+      "location": "Bursa",
+      "pm2_5": 40.65,
+      "pm10": 39.45,
+      "temperature": 7.6
+    },
+    {
+      "actual": 43.35,
+      "predicted": 42.64,
+      "residual": 0.71,
+      "location": "Bursa",
+      "pm2_5": 42.76,
+      "pm10": 58.04,
+      "temperature": 32.7
+    },
+    {
+      "actual": 33.67,
+      "predicted": 36.39,
+      "residual": -2.72,
+      "location": "Bursa",
+      "pm2_5": 30.94,
+      "pm10": 50.91,
+      "temperature": 23.5
+    },
+    {
+      "actual": 34.08,
+      "predicted": 39.46,
+      "residual": -5.38,
+      "location": "Istanbul",
+      "pm2_5": 38.47,
+      "pm10": 53.78,
+      "temperature": 29.8
+    },
+    {
+      "actual": 48.27,
+      "predicted": 46.18,
+      "residual": 2.09,
+      "location": "Ankara",
+      "pm2_5": 37.53,
+      "pm10": 74.71,
+      "temperature": 23.5
+    },
+    {
+      "actual": 52.6,
+      "predicted": 46.33,
+      "residual": 6.27,
+      "location": "Izmir",
+      "pm2_5": 48.63,
+      "pm10": 52.39,
+      "temperature": 17.5
+    },
+    {
+      "actual": 45.18,
+      "predicted": 41.52,
+      "residual": 3.66,
+      "location": "Izmir",
+      "pm2_5": 38.75,
+      "pm10": 46.81,
+      "temperature": 8.3
+    },
+    {
+      "actual": 44.23,
+      "predicted": 42.14,
+      "residual": 2.09,
+      "location": "Istanbul",
+      "pm2_5": 26.55,
+      "pm10": 67.44,
+      "temperature": 6.6
+    },
+    {
+      "actual": 36.27,
+      "predicted": 22.94,
+      "residual": 13.33,
+      "location": "Ankara",
+      "pm2_5": 12.0,
+      "pm10": 39.69,
+      "temperature": 23.1
+    },
+    {
+      "actual": 49.25,
+      "predicted": 48.68,
+      "residual": 0.57,
+      "location": "Bursa",
+      "pm2_5": 41.34,
+      "pm10": 81.41,
+      "temperature": 33.7
+    },
+    {
+      "actual": 35.0,
+      "predicted": 36.89,
+      "residual": -1.89,
+      "location": "Izmir",
+      "pm2_5": 35.79,
+      "pm10": 46.42,
+      "temperature": 23.4
+    },
+    {
+      "actual": 56.81,
+      "predicted": 50.73,
+      "residual": 6.08,
+      "location": "Izmir",
+      "pm2_5": 35.72,
+      "pm10": 94.09,
+      "temperature": 25.0
+    },
+    {
+      "actual": 45.5,
+      "predicted": 42.24,
+      "residual": 3.26,
+      "location": "Izmir",
+      "pm2_5": 29.18,
+      "pm10": 73.04,
+      "temperature": 19.6
+    },
+    {
+      "actual": 43.41,
+      "predicted": 46.94,
+      "residual": -3.53,
+      "location": "Bursa",
+      "pm2_5": 36.56,
+      "pm10": 74.62,
+      "temperature": 20.2
+    },
+    {
+      "actual": 29.64,
+      "predicted": 28.94,
+      "residual": 0.7,
+      "location": "Bursa",
+      "pm2_5": 27.61,
+      "pm10": 32.22,
+      "temperature": 24.5
+    },
+    {
+      "actual": 54.26,
+      "predicted": 50.17,
+      "residual": 4.09,
+      "location": "Istanbul",
+      "pm2_5": 44.21,
+      "pm10": 82.25,
+      "temperature": 33.1
+    },
+    {
+      "actual": 61.59,
+      "predicted": 57.65,
+      "residual": 3.94,
+      "location": "Ankara",
+      "pm2_5": 37.87,
+      "pm10": 108.98,
+      "temperature": 18.0
+    },
+    {
+      "actual": 20.72,
+      "predicted": 31.13,
+      "residual": -10.41,
+      "location": "Bursa",
+      "pm2_5": 25.65,
+      "pm10": 48.06,
+      "temperature": 32.2
+    },
+    {
+      "actual": 46.74,
+      "predicted": 50.03,
+      "residual": -3.29,
+      "location": "Ankara",
+      "pm2_5": 27.46,
+      "pm10": 94.33,
+      "temperature": 8.0
+    },
+    {
+      "actual": 37.61,
+      "predicted": 40.46,
+      "residual": -2.85,
+      "location": "Izmir",
+      "pm2_5": 29.31,
+      "pm10": 70.01,
+      "temperature": 24.3
+    },
+    {
+      "actual": 49.9,
+      "predicted": 45.29,
+      "residual": 4.61,
+      "location": "Bursa",
+      "pm2_5": 19.15,
+      "pm10": 97.58,
+      "temperature": 18.7
+    },
+    {
+      "actual": 47.32,
+      "predicted": 49.71,
+      "residual": -2.39,
+      "location": "Ankara",
+      "pm2_5": 39.64,
+      "pm10": 88.98,
+      "temperature": 32.4
+    },
+    {
+      "actual": 38.0,
+      "predicted": 34.59,
+      "residual": 3.41,
+      "location": "Izmir",
+      "pm2_5": 47.27,
+      "pm10": 25.74,
+      "temperature": 33.1
+    },
+    {
+      "actual": 54.84,
+      "predicted": 55.25,
+      "residual": -0.41,
+      "location": "Ankara",
+      "pm2_5": 33.99,
+      "pm10": 106.44,
+      "temperature": 16.4
+    },
+    {
+      "actual": 26.13,
+      "predicted": 34.25,
+      "residual": -8.12,
+      "location": "Istanbul",
+      "pm2_5": 16.19,
+      "pm10": 77.35,
+      "temperature": 34.7
+    },
+    {
+      "actual": 32.7,
+      "predicted": 27.93,
+      "residual": 4.77,
+      "location": "Ankara",
+      "pm2_5": 14.3,
+      "pm10": 58.38,
+      "temperature": 31.8
+    },
+    {
+      "actual": 42.68,
+      "predicted": 49.83,
+      "residual": -7.15,
+      "location": "Istanbul",
+      "pm2_5": 47.27,
+      "pm10": 72.6,
+      "temperature": 28.2
+    },
+    {
+      "actual": 28.16,
+      "predicted": 35.25,
+      "residual": -7.09,
+      "location": "Istanbul",
+      "pm2_5": 31.81,
+      "pm10": 47.44,
+      "temperature": 24.6
+    },
+    {
+      "actual": 46.42,
+      "predicted": 38.62,
+      "residual": 7.8,
+      "location": "Ankara",
+      "pm2_5": 19.82,
+      "pm10": 67.88,
+      "temperature": 6.4
+    },
+    {
+      "actual": 54.41,
+      "predicted": 46.98,
+      "residual": 7.43,
+      "location": "Istanbul",
+      "pm2_5": 29.39,
+      "pm10": 90.01,
+      "temperature": 23.2
+    },
+    {
+      "actual": 51.55,
+      "predicted": 51.54,
+      "residual": 0.01,
+      "location": "Ankara",
+      "pm2_5": 34.24,
+      "pm10": 89.19,
+      "temperature": 9.9
+    },
+    {
+      "actual": 41.91,
+      "predicted": 34.77,
+      "residual": 7.14,
+      "location": "Izmir",
+      "pm2_5": 7.47,
+      "pm10": 79.4,
+      "temperature": 11.6
+    },
+    {
+      "actual": 58.93,
+      "predicted": 61.04,
+      "residual": -2.11,
+      "location": "Bursa",
+      "pm2_5": 47.73,
+      "pm10": 94.85,
+      "temperature": 8.0
+    },
+    {
+      "actual": 60.91,
+      "predicted": 57.18,
+      "residual": 3.73,
+      "location": "Bursa",
+      "pm2_5": 43.22,
+      "pm10": 107.38,
+      "temperature": 34.6
+    },
+    {
+      "actual": 49.72,
+      "predicted": 50.28,
+      "residual": -0.56,
+      "location": "Bursa",
+      "pm2_5": 43.16,
+      "pm10": 82.28,
+      "temperature": 31.6
+    },
+    {
+      "actual": 41.59,
+      "predicted": 42.67,
+      "residual": -1.08,
+      "location": "Bursa",
+      "pm2_5": 33.8,
+      "pm10": 60.73,
+      "temperature": 13.9
+    },
+    {
+      "actual": 48.2,
+      "predicted": 39.19,
+      "residual": 9.01,
+      "location": "Bursa",
+      "pm2_5": 33.1,
+      "pm10": 53.58,
+      "temperature": 18.9
+    },
+    {
+      "actual": 45.78,
+      "predicted": 43.92,
+      "residual": 1.86,
+      "location": "Bursa",
+      "pm2_5": 40.24,
+      "pm10": 63.0,
+      "temperature": 27.3
+    },
+    {
+      "actual": 41.22,
+      "predicted": 45.59,
+      "residual": -4.37,
+      "location": "Izmir",
+      "pm2_5": 30.8,
+      "pm10": 73.18,
+      "temperature": 7.1
+    },
+    {
+      "actual": 40.55,
+      "predicted": 36.82,
+      "residual": 3.73,
+      "location": "Izmir",
+      "pm2_5": 22.52,
+      "pm10": 60.12,
+      "temperature": 10.6
+    },
+    {
+      "actual": 46.94,
+      "predicted": 42.95,
+      "residual": 3.99,
+      "location": "Ankara",
+      "pm2_5": 39.53,
+      "pm10": 54.79,
+      "temperature": 15.0
+    },
+    {
+      "actual": 38.41,
+      "predicted": 36.84,
+      "residual": 1.57,
+      "location": "Ankara",
+      "pm2_5": 17.91,
+      "pm10": 69.97,
+      "temperature": 13.6
+    },
+    {
+      "actual": 35.02,
+      "predicted": 34.21,
+      "residual": 0.81,
+      "location": "Izmir",
+      "pm2_5": 25.39,
+      "pm10": 56.75,
+      "temperature": 25.9
+    },
+    {
+      "actual": 68.91,
+      "predicted": 60.71,
+      "residual": 8.2,
+      "location": "Ankara",
+      "pm2_5": 33.72,
+      "pm10": 119.6,
+      "temperature": 8.0
+    },
+    {
+      "actual": 28.61,
+      "predicted": 32.65,
+      "residual": -4.04,
+      "location": "Ankara",
+      "pm2_5": 17.49,
+      "pm10": 54.88,
+      "temperature": 11.0
+    },
+    {
+      "actual": 39.09,
+      "predicted": 40.32,
+      "residual": -1.23,
+      "location": "Bursa",
+      "pm2_5": 32.42,
+      "pm10": 68.32,
+      "temperature": 33.5
+    },
+    {
+      "actual": 42.67,
+      "predicted": 40.23,
+      "residual": 2.44,
+      "location": "Ankara",
+      "pm2_5": 32.86,
+      "pm10": 65.62,
+      "temperature": 27.9
+    },
+    {
+      "actual": 44.61,
+      "predicted": 48.53,
+      "residual": -3.92,
+      "location": "Bursa",
+      "pm2_5": 43.3,
+      "pm10": 69.34,
+      "temperature": 21.4
+    },
+    {
+      "actual": 40.77,
+      "predicted": 48.85,
+      "residual": -8.08,
+      "location": "Izmir",
+      "pm2_5": 46.8,
+      "pm10": 59.67,
+      "temperature": 11.1
+    },
+    {
+      "actual": 36.56,
+      "predicted": 35.61,
+      "residual": 0.95,
+      "location": "Istanbul",
+      "pm2_5": 30.14,
+      "pm10": 54.69,
+      "temperature": 29.4
+    },
+    {
+      "actual": 52.39,
+      "predicted": 49.18,
+      "residual": 3.21,
+      "location": "Ankara",
+      "pm2_5": 42.55,
+      "pm10": 67.56,
+      "temperature": 10.5
+    },
+    {
+      "actual": 27.38,
+      "predicted": 29.85,
+      "residual": -2.47,
+      "location": "Izmir",
+      "pm2_5": 36.5,
+      "pm10": 23.84,
+      "temperature": 26.8
+    },
+    {
+      "actual": 44.06,
+      "predicted": 42.87,
+      "residual": 1.19,
+      "location": "Istanbul",
+      "pm2_5": 34.8,
+      "pm10": 74.69,
+      "temperature": 34.6
+    },
+    {
+      "actual": 40.07,
+      "predicted": 33.81,
+      "residual": 6.26,
+      "location": "Izmir",
+      "pm2_5": 27.97,
+      "pm10": 50.96,
+      "temperature": 25.8
+    },
+    {
+      "actual": 42.53,
+      "predicted": 38.99,
+      "residual": 3.54,
+      "location": "Ankara",
+      "pm2_5": 36.18,
+      "pm10": 57.68,
+      "temperature": 30.7
+    },
+    {
+      "actual": 47.25,
+      "predicted": 46.32,
+      "residual": 0.93,
+      "location": "Istanbul",
+      "pm2_5": 35.15,
+      "pm10": 73.45,
+      "temperature": 16.4
+    },
+    {
+      "actual": 53.59,
+      "predicted": 48.65,
+      "residual": 4.94,
+      "location": "Ankara",
+      "pm2_5": 36.39,
+      "pm10": 81.08,
+      "temperature": 17.7
+    },
+    {
+      "actual": 48.91,
+      "predicted": 47.78,
+      "residual": 1.13,
+      "location": "Bursa",
+      "pm2_5": 35.07,
+      "pm10": 84.04,
+      "temperature": 26.3
+    },
+    {
+      "actual": 57.7,
+      "predicted": 58.27,
+      "residual": -0.57,
+      "location": "Bursa",
+      "pm2_5": 45.27,
+      "pm10": 95.9,
+      "temperature": 17.2
+    },
+    {
+      "actual": 44.49,
+      "predicted": 44.47,
+      "residual": 0.02,
+      "location": "Istanbul",
+      "pm2_5": 31.19,
+      "pm10": 76.71,
+      "temperature": 20.5
+    },
+    {
+      "actual": 33.11,
+      "predicted": 38.93,
+      "residual": -5.82,
+      "location": "Ankara",
+      "pm2_5": 36.42,
+      "pm10": 59.16,
+      "temperature": 33.8
+    },
+    {
+      "actual": 26.49,
+      "predicted": 30.67,
+      "residual": -4.18,
+      "location": "Istanbul",
+      "pm2_5": 6.11,
+      "pm10": 72.88,
+      "temperature": 20.5
+    },
+    {
+      "actual": 33.5,
+      "predicted": 33.5,
+      "residual": 0.0,
+      "location": "Istanbul",
+      "pm2_5": 30.77,
+      "pm10": 41.04,
+      "temperature": 21.2
+    },
+    {
+      "actual": 50.64,
+      "predicted": 52.38,
+      "residual": -1.74,
+      "location": "Ankara",
+      "pm2_5": 37.69,
+      "pm10": 96.95,
+      "temperature": 26.0
+    },
+    {
+      "actual": 41.52,
+      "predicted": 35.76,
+      "residual": 5.76,
+      "location": "Istanbul",
+      "pm2_5": 37.19,
+      "pm10": 31.78,
+      "temperature": 12.3
+    },
+    {
+      "actual": 50.16,
+      "predicted": 43.97,
+      "residual": 6.19,
+      "location": "Izmir",
+      "pm2_5": 39.53,
+      "pm10": 60.39,
+      "temperature": 18.2
+    },
+    {
+      "actual": 44.99,
+      "predicted": 41.66,
+      "residual": 3.33,
+      "location": "Istanbul",
+      "pm2_5": 36.47,
+      "pm10": 62.54,
+      "temperature": 26.8
+    },
+    {
+      "actual": 41.55,
+      "predicted": 42.3,
+      "residual": -0.75,
+      "location": "Bursa",
+      "pm2_5": 30.58,
+      "pm10": 64.35,
+      "temperature": 13.0
+    },
+    {
+      "actual": 48.22,
+      "predicted": 46.98,
+      "residual": 1.24,
+      "location": "Istanbul",
+      "pm2_5": 37.65,
+      "pm10": 63.94,
+      "temperature": 5.2
+    },
+    {
+      "actual": 44.26,
+      "predicted": 39.42,
+      "residual": 4.84,
+      "location": "Ankara",
+      "pm2_5": 35.98,
+      "pm10": 48.8,
+      "temperature": 14.8
+    },
+    {
+      "actual": 58.57,
+      "predicted": 53.03,
+      "residual": 5.54,
+      "location": "Ankara",
+      "pm2_5": 31.73,
+      "pm10": 98.25,
+      "temperature": 9.6
+    },
+    {
+      "actual": 44.35,
+      "predicted": 41.92,
+      "residual": 2.43,
+      "location": "Ankara",
+      "pm2_5": 20.17,
+      "pm10": 89.05,
+      "temperature": 22.3
+    },
+    {
+      "actual": 31.23,
+      "predicted": 32.29,
+      "residual": -1.06,
+      "location": "Izmir",
+      "pm2_5": 27.93,
+      "pm10": 50.66,
+      "temperature": 32.9
+    },
+    {
+      "actual": 42.64,
+      "predicted": 39.06,
+      "residual": 3.58,
+      "location": "Bursa",
+      "pm2_5": 17.03,
+      "pm10": 85.9,
+      "temperature": 27.1
+    },
+    {
+      "actual": 38.39,
+      "predicted": 34.73,
+      "residual": 3.66,
+      "location": "Izmir",
+      "pm2_5": 20.09,
+      "pm10": 56.88,
+      "temperature": 10.1
+    },
+    {
+      "actual": 39.85,
+      "predicted": 47.0,
+      "residual": -7.15,
+      "location": "Bursa",
+      "pm2_5": 39.27,
+      "pm10": 64.12,
+      "temperature": 11.1
+    },
+    {
+      "actual": 51.33,
+      "predicted": 43.93,
+      "residual": 7.4,
+      "location": "Ankara",
+      "pm2_5": 33.35,
+      "pm10": 66.46,
+      "temperature": 11.9
+    },
+    {
+      "actual": 42.09,
+      "predicted": 36.93,
+      "residual": 5.16,
+      "location": "Izmir",
+      "pm2_5": 16.28,
+      "pm10": 79.37,
+      "temperature": 23.0
+    },
+    {
+      "actual": 44.94,
+      "predicted": 43.96,
+      "residual": 0.98,
+      "location": "Bursa",
+      "pm2_5": 47.27,
+      "pm10": 48.38,
+      "temperature": 23.1
+    },
+    {
+      "actual": 29.99,
+      "predicted": 35.33,
+      "residual": -5.34,
+      "location": "Izmir",
+      "pm2_5": 30.57,
+      "pm10": 39.09,
+      "temperature": 7.1
+    }
+  ],
+  "location_statistics": {
+    "Ankara": {
+      "count": 365,
+      "avg_aqi": 44.69,
+      "avg_pm25": 34.74,
+      "avg_pm10": 70.66,
+      "avg_temp": 19.23
+    },
+    "Bursa": {
+      "count": 365,
+      "avg_aqi": 44.71,
+      "avg_pm25": 35.11,
+      "avg_pm10": 69.97,
+      "avg_temp": 20.08
+    },
+    "Istanbul": {
+      "count": 365,
+      "avg_aqi": 43.95,
+      "avg_pm25": 35.13,
+      "avg_pm10": 68.23,
+      "avg_temp": 20.11
+    },
+    "Izmir": {
+      "count": 365,
+      "avg_aqi": 44.64,
+      "avg_pm25": 35.33,
+      "avg_pm10": 70.22,
+      "avg_temp": 20.52
+    }
+  }
+}
