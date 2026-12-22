@@ -15,7 +15,7 @@ ANALYTICS_PATH = os.path.join(BASE_DIR, 'artifacts', 'analytics_data.json')
 
 app = FastAPI(
     title="AirScope API",
-    description="Production-grade Machine Learning API for Environmental Air Quality Prediction",
+    description="Regression API for Environmental Air Quality Prediction",
     version="1.0.0"
 )
 
@@ -160,6 +160,11 @@ def predict(request: PredictRequest):
     if model_pipeline is None:
         raise HTTPException(status_code=503, detail="Model pipeline is not loaded. Please ensure train_model.py has been executed.")
 
+    metrics = model_metadata.get("evaluation_metrics") or {}
+    if (not all(model_metadata.get(k) for k in ("model_name", "algorithm"))
+            or any(metrics.get(k) is None for k in ("test_r2", "test_mae", "test_rmse"))):
+        raise HTTPException(status_code=503, detail="Model evaluation unavailable. Retrain the model.")
+
     try:
         # Create single-row DataFrame matching the exact training column names and ordering
         input_data = pd.DataFrame([{
@@ -173,8 +178,8 @@ def predict(request: PredictRequest):
         raw_pred = model_pipeline.predict(input_data)[0]
         predicted_aqi = round(float(raw_pred), 2)
 
-        # Standard uncertainty bounds (+/- 1 RMSE from evaluation)
-        test_rmse = model_metadata.get('evaluation_metrics', {}).get('test_rmse', 5.12)
+        # Descriptive error band (+/- 1 RMSE from evaluation)
+        test_rmse = metrics['test_rmse']
         lower_bound = max(0.0, round(predicted_aqi - test_rmse, 2))
         upper_bound = round(predicted_aqi + test_rmse, 2)
 
@@ -189,7 +194,7 @@ def predict(request: PredictRequest):
             "uncertainty_interval": {
                 "lower": lower_bound,
                 "upper": upper_bound,
-                "confidence_note": f"Estimated +/- {test_rmse} AQI (1 standard deviation based on held-out test RMSE)"
+                "confidence_note": f"Estimated +/- {test_rmse} AQI (held-out RMSE, no coverage guarantee)"
             },
             "inputs": {
                 "location": request.location,
@@ -198,15 +203,15 @@ def predict(request: PredictRequest):
                 "temperature": request.temperature
             },
             "model_metadata": {
-                "model_name": model_metadata.get('model_name', 'Ridge Regression'),
-                "algorithm": model_metadata.get('algorithm', 'Ridge (L2 Regularized Linear Regression)'),
-                "test_r2": model_metadata.get('evaluation_metrics', {}).get('test_r2', 0.7084),
-                "test_mae": model_metadata.get('evaluation_metrics', {}).get('test_mae', 4.0392),
+                "model_name": model_metadata['model_name'],
+                "algorithm": model_metadata['algorithm'],
+                "test_r2": metrics['test_r2'],
+                "test_mae": metrics['test_mae'],
                 "test_rmse": test_rmse
             }
         }
     except Exception as e:
-        raise HTTPException(status_code=500, detail=f"Prediction error: {str(e)}")
+        raise HTTPException(status_code=500, detail="Prediction failed.") from e
 
 if __name__ == "__main__":
     import uvicorn

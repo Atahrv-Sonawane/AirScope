@@ -1,16 +1,7 @@
-# React + Vite
+# AirScope client
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Follow the [API and model setup](../README.md) first. From this directory run `npm ci`, then `npm run dev`. The default API origin is `http://localhost:8000`. To change it, copy [.env.example](.env.example) to `.env.local`, edit the origin and restart Vite.
 
-Currently, two official plugins are available:
+The [API client](src/services/api.js) handles requests. [PredictionForm](src/components/PredictionForm.jsx) accepts observations, and [PredictionResult](src/components/PredictionResult.jsx) displays the estimate with a descriptive error band.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Use `npm run build` to produce a bundle in dist.

@@ -14,7 +14,7 @@ export default function Footer() {
               <span style={{ fontWeight: 700, fontSize: '1.1rem', color: 'var(--forest-900)' }}>AirScope</span>
             </div>
             <p style={{ fontSize: '0.82rem', color: 'var(--text-muted)', maxWidth: '380px', lineHeight: 1.5 }}>
-              Production Machine Learning Air Quality Prediction System. Built with scikit-learn, FastAPI, and React.
+              Air quality estimation demo. Built with scikit-learn, FastAPI, and React.
             </p>
           </div>
 

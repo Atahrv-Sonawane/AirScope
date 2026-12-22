@@ -65,7 +65,7 @@ bad_payload = json.dumps({"location": "Mars", "pm2_5": 20, "pm10": 50, "temperat
 bad_req = urllib.request.Request(f"{BASE_URL}/api/predict", data=bad_payload, headers={"Content-Type": "application/json"})
 try:
     with urllib.request.urlopen(bad_req) as resp:
-        print("ERROR: Invalid location was not rejected!")
+        raise AssertionError("Invalid location was accepted")
 except urllib.error.HTTPError as e:
     print(f"\n5. Invalid location rejection test: HTTP {e.code} (Correctly rejected by Pydantic validator)")
     assert e.code == 422

@@ -101,7 +101,7 @@ export default function PredictionResult({ result }) {
       <div style={{ backgroundColor: 'var(--bg-subtle)', borderRadius: 'var(--radius-sm)', padding: '12px 16px', marginBottom: '20px', border: '1px solid var(--border-light)' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
           <span style={{ fontSize: '0.82rem', fontWeight: 600, color: 'var(--forest-900)' }}>
-            Empirical Confidence Interval (±1 RMSE):
+            Typical error band (±1 RMSE):
           </span>
           <span style={{ fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: '0.92rem', color: 'var(--forest-800)' }}>
             [{uncertainty_interval.lower} – {uncertainty_interval.upper}] AQI

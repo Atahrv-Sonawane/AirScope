@@ -128,7 +128,7 @@ export default function ModelDetails({ modelInfo }) {
                 {evaluation_metrics.test_rmse}
               </div>
               <p style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
-                Standard deviation of residuals, establishing confidence intervals.
+                Root mean squared error gives larger errors more weight.
               </p>
             </div>
           </div>

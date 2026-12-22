@@ -14,15 +14,15 @@ export default function Hero({ onStartPredicting, onViewAnalytics, modelInfo }) 
         {/* Main Hero Header */}
         <div style={{ maxWidth: '820px', marginBottom: '40px' }}>
           <div className="badge badge-forest" style={{ marginBottom: '16px' }}>
-            <ShieldCheck size={14} /> Production Environmental ML System
+            <ShieldCheck size={14} /> Environmental regression demo
           </div>
           <h1 style={{ marginBottom: '18px', fontSize: '2.5rem', color: 'var(--forest-900)' }}>
             Empirical Air Quality Prediction for Metropolitan Environments
           </h1>
           <p style={{ fontSize: '1.15rem', color: 'var(--text-secondary)', lineHeight: 1.6, marginBottom: '28px' }}>
-            AirScope is a calibrated atmospheric analytics platform that translates fine particulate matter (PM2.5),
-            coarse particulate matter (PM10), ambient temperature, and regional topography into actionable continuous
-            Air Quality Index (AQI) forecasts using cross-validated machine learning pipelines.
+            AirScope estimates AQI from PM2.5,
+            PM10, ambient temperature and city. Compare model performance on
+            daily records from four Turkish cities.
           </p>
 
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
